@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "models": 12,
+  "interventions": 120,
+  "elapsed_seconds": 543.026368153,
+  "training_launched": false,
+  "report": {
+    "complete": true,
+    "figures": 5,
+    "output": "/artifacts/studies/capacity-replication-20261230-002952/followups/token-difficulty-20261230-204617/plots"
+  },
+  "run_id": "token-difficulty-20261230-204617",
+  "additional_allowance_usd": 3.0,
+  "conservatively_accounted_usd": 1.51587504974535,
+  "full_reservation_usd": 2.767
+}

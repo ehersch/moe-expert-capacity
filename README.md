@@ -112,3 +112,8 @@ half-scaling in saved mixed checkpoints. See [the protocol](docs/token-difficult
 It includes checkpoint identity checks, document-paired uncertainty and automatic
 CPU report generation. It does not start during installation or testing; the
 original Modal entrypoint requires the author's existing checkpoint Volume.
+
+The completed follow-up evaluated 12 checkpoints and 120 paired conditions in a
+543-second GPU call, with $1.52 conservative accounting including overhead
+reserve. [Results and limitations](results/token_diagnostics/README.md) and
+[the five-figure gallery](results/token_diagnostics/plots/index.html) are included.

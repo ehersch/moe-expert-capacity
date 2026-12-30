@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "models": 12,
+  "interventions": 120,
+  "paired_domain_baselines": 60,
+  "maximum_baseline_loss_difference_from_previous_probe": 4.172325134277344e-07,
+  "baseline_tolerance_nats_per_token": 1e-06,
+  "raw_arrays_downloaded": false,
+  "training_launched": false
+}

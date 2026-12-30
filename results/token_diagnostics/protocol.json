@@ -1,0 +1,2766 @@
+{
+  "domains": [
+    "knowledge",
+    "programming",
+    "mathematics",
+    "stories",
+    "education"
+  ],
+  "recipe": {
+    "group_id": "capacity-replication-20261230-002952",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "variants": [
+      "normal",
+      "uniform_capacity",
+      "mixed",
+      "shared_large"
+    ],
+    "checkpoint_step": 1000,
+    "documents_per_domain": 32,
+    "tokens_per_document": 128,
+    "probe_seed": 20261217,
+    "batch_size": 8,
+    "reference_model": "42/uniform_capacity",
+    "difficulty_bins": 5,
+    "bootstrap_documents": 512,
+    "interventions": [
+      "large_zero",
+      "small_zero_0",
+      "small_zero_1",
+      "small_zero_2",
+      "large_half"
+    ],
+    "gpu_hard_timeout_seconds": 1800,
+    "gpu_soft_timeout_seconds": 1500,
+    "additional_allowance_usd": 3.0,
+    "conservative_resource_usd_per_second": 0.00095,
+    "overhead_reserve_usd": 1.0,
+    "automatic_retries": false,
+    "training_launched": false,
+    "scope": "Inference only on saved checkpoints; paired token-level diagnostics and one-layer output interventions; no tokenizer, dataset, optimizer, model-weight or checkpoint changes.",
+    "source_commit": "12454318e8a06a71a6b97d4dae434ec4860f2f3a",
+    "code_sha256": {
+      "looped_moe/metrics.py": "cd23957f3e76a73f36b2e39542f75d2ca871e2a0a4048c5ed17c3639244e1fac",
+      "looped_moe/model.py": "3b2bae9385cb8ae405db7e6df52f5d78fb518f02d3b3b7c1fb10fbaf4da886bf",
+      "looped_moe/capacity.py": "7c81a619d4b498d0af5da3306c9b4e988bec5e9f252b8b41b7459ababeba941c",
+      "looped_moe/layer.py": "ebdd91c0fb756e206675fe1aef4fbb32828a2e1b00ad6483e6233a0826d36e42",
+      "looped_moe/capacity_replication.py": "b4902a878b55654b10411e624acb4101f8748131c290d6ff76d9b7e3124f8d74",
+      "looped_moe/data.py": "707bd871e26761c2a1f97e5286571d72140c97e7ccf7d43b736af06ce81fe660",
+      "looped_moe/replication.py": "81d00212ce34f96ff12b61b03f5ecc46e85aa93a035b04ec27c746e317f49b6a",
+      "looped_moe/screening.py": "ebf3a1c8228f54fd952589fe34ab1b1f31f73d8e10cf6c1b2de1475b9718d22d",
+      "looped_moe/__init__.py": "90af239005ec1369ae887c8889d31491ce4b98a0de2930989fb0443223df67d3",
+      "looped_moe/train.py": "5de9abab1c84571374edb31f5c2c52e9fdc62531d91e716ede0a5c71ec7c8f4a",
+      "looped_moe/embeddings.py": "f27989b6b333e7d474a266d752e941d46285ea05a2a96cd322f098bdede1296d",
+      "looped_moe/tracking.py": "561534e7493dab8fa64cd12b5595fd43d12d4b77d19918e772ff5effebd7a9f2",
+      "looped_moe/attention.py": "1d08d0dbb4b86d277432300822c6917b9ceb0ac74b6c5c7c21913a7a72445b19",
+      "looped_moe/experiments/plot_token_diagnostics.py": "1f6f6ea98f9ad557d766582b9e51b1f14448e1489561cab2cac84d03f878b599",
+      "looped_moe/experiments/plot.py": "b788478c939cbf3f50b02e6c248859c794ac173ded6c62d87b10c0f1ae9a8ff5",
+      "looped_moe/experiments/plot_screening.py": "fbc8c64666b478d03731462152447b9a27ea1d021536a45074a66d7f7b7c782e",
+      "looped_moe/experiments/capacity_replication_eval.py": "d29834960ead1b28c77eb4c69458a3917be43ea003fdcd06ff80e5b31ad64402",
+      "looped_moe/experiments/capacity_latency.py": "7dd50a35a114ba833b521187f9662b777f54f89c490197ae6e4885043a226f7d",
+      "looped_moe/experiments/compare_capacity_routing.py": "59dd98b172aa3e0e3f7538ac4424f355ee99165a6d32fbe41bed1c6dc292256b",
+      "looped_moe/experiments/plot_residual.py": "ce1f6dd419f8e02edff095f2fce8307c0a1d4b7f688818a419243dccca13ced8",
+      "looped_moe/experiments/ablate.py": "235822f109fbc22b57eb59d132523c9df09f7d36dc929159dbb7e97be2464c4a",
+      "looped_moe/experiments/token_diagnostics.py": "fc2e99706080d5422529ed607b72c93f2f51f73b99f2d7609357b4b26c7320e0",
+      "looped_moe/experiments/residual.py": "d01fdaad2904c50eae7101a6a5b25928b9434ded59c00eaf6b034c07f3591c15",
+      "looped_moe/experiments/collect.py": "217d1b42ed61b5f6956ef0ba015f29af6ac64ef317a7d8f78f695c336fe350ca",
+      "looped_moe/experiments/profile_moe.py": "570d3e846f2888855009937babb3f14ef8dd3a6ea84d9b5939f8f8a7e8c1bd7d",
+      "looped_moe/experiments/plot_ablation.py": "30184b04b2ec6265b7175cfd1689603eba2c1d86e0e3edea7705fda2810ddec6",
+      "looped_moe/experiments/routing_history.py": "e2d04b6c9bc70cc39cd57f768076c81996451f6187d6c1613923af69b376c43c",
+      "looped_moe/experiments/plot_capacity.py": "27d2276bf9317ffe829593ff343f2c09db3c6b474a8c7db56a4f446157507fff",
+      "looped_moe/experiments/discover_capacity_routing.py": "2feb9841a7f7fce155c54ac1dd680beba8aa8ca3eacc90768d4b4c983623e423",
+      "looped_moe/experiments/plot_routing_history.py": "8047e3525b4951f181a17c4782bfc71f595f1f744284aafde1d68d6a0262d27a",
+      "looped_moe/experiments/__init__.py": "0e7695b030052a01f62d366894843754fbeec9ef8020c95627e57d74bfa40213",
+      "looped_moe/experiments/analyze_capacity_1000.py": "19c1f3e031cdfb8ea913fd0462f9bbcc6efdf420a3e873073dc83954c740103f",
+      "looped_moe/experiments/plot_profile.py": "c801efaa7eb041a70d8dc496f0cc41ff7215ec8d75c2db5643b6b96812232afe"
+    }
+  },
+  "document_sha256": {
+    "knowledge": [
+      "b6cc5800d3a70bcc871a68782e8458e4b03291e441cd3c5c81668553aa25021d",
+      "0dc884616aa1d71f65b08d40b495491518701131799606cdd660528f386ee7a9",
+      "2bbdd4ade584fb4655a6c301f8dc0fabe9b5aa552d0ee8217d3c7042ce54ae72",
+      "0f2c39b2691e926b5a9f419f3230f48199c94adcf97bf2dfd4f061abce6166b5",
+      "4d47c32ea0db3f5abf61d120570979b3e03d3f789d73f8ce60ab86e00af00d70",
+      "a32c6b6eaf0c848f8bb13d056750bf847e5425149cfaf81bc21eac58a746d094",
+      "cf2978ba7c2351fbd3765e59e61157dfc2efaaed33cd3c1f5608b2f50b709714",
+      "a84c7afb06b752e3e48373de538f15e6ff8940a3ed4110fd6cb1a76e617d7aaf",
+      "0becf9aed972cee169b03e470c4288680ab118ea3c859de77cf69060fbb2e643",
+      "60c4ed34db5407ee34e20639f693ff32d0c38362f50197dad1fe68621ff388e9",
+      "f91d7c1d67e5e404738750020406008731d3ec516d51cc22afdfaa63a0b4bcd9",
+      "315a034a7c4c58ca25cea8dc59f73e3cf1e27d44ab1e96008d674dd29a5cbb34",
+      "c7ce7f5aa6fa291bd4f0fbf83ef44acbd04b74049b8a1bb2e18647337b9dcd50",
+      "a70d632f68249ae56d3a96dc5c88c72f6132507bb5c9e28e8d6e5b4ab651f2ee",
+      "4a9a22b752f63ad5e18674aea6275bd00253bc6ddc0061689d356e45b98d267f",
+      "0305255b5788e4401a126d53fbb67a56347174951c0f118fd3d6b74380ede561",
+      "603dcff29f237103949c85ba7aefe9c96aa2574c891ac3a19fdd242ed291fe03",
+      "db154d5fc2bdb2479b460876231d5ca1c345092f9b3a1a6632a6f641fc1b5f92",
+      "e395cb61e00b32dd62b01fd107b79f577c0a883ec81586068018ac3ee842453a",
+      "b02cb145fb64111c83be9cab5c5afe936bcf77ec32e1afdcf03ef8816d0b0d4c",
+      "d9d394c074e80b4fc6b051d1648b97a85e67d76b0992a7ec09270e1cde89ccc0",
+      "08aee4703264e4085dc2891bae1b2e941b340a78b4040c4657279b765b90170e",
+      "44d28543286e25f1814d1d2c95f6eff4b70d49b8111e7f53da0d7231b33e77fb",
+      "3ef751c04c450d84742f3f8c6e2c12213efbc6f6e673922e036f0e5d9c2d7077",
+      "da9f7cc81056389c5484e8699c123f03fbe509f03c12b50d39867efad27f4afe",
+      "8d07b2b1cd8a4d95f7f0a24105be2c55db18902b0bc6be8f4f85c219a5008912",
+      "1339ae4720b2b89aeb051d3cb3ed79ca4f59eabea9e3d413afc7ad9c896697a2",
+      "de05307b0da8e35f91243c6d9964a39422f162549e8f40645d1343b4d9cb9f8e",
+      "4f34c8acec6e9c24c2f338e66732c8df7f870e94ed8e5187f34c710b6717091a",
+      "7e6467b08edb85606ee4acf4ffea780355ed16c13060550297d3cbbf265555a8",
+      "3ac2109a1311eb6aa5019d29957fee59fe374749fc7542b224dace2718a4c924",
+      "fc9bd8f77d81835ec563e3736f3349705e3c6efd1596db30ad5ff1abc8a9a0d0"
+    ],
+    "programming": [
+      "1b28d95dbd682d4311e73ec18a5a018e30618903fee74997752c8ca2f10b7e12",
+      "6595316d2212c4deff05e5b1fc564b2e13dbbb1e5877c85d37b208aeec141575",
+      "013aa0ffb19e22ce9fbc5c41ce9aec9dda3e0f08c4885010f757ebba5b283fbe",
+      "d5e7f35238a8668c0fa375eada61fe6006f39bf03d519df848b6ae8310140e21",
+      "202319cce797267649c97817b054f437cd9c878d5c83f9d0b844f792e43ece6d",
+      "97bb9567ca813d2fdda85f0a59ba0856895b532d94225c1466930860fc7b3d17",
+      "204382166154bebb4ac584774dbbc86146c656363ff2503e751e9ac1e7877c74",
+      "1325a26c0e9b5d3f60a5a33a77240cebfa094bedfb406f2262dc839afff5cff2",
+      "638fbecb081c3d617860140bbb7997356137808851b043b99dff95c7abd8adea",
+      "bb810d8b9f2bfde0d43a234693afb8d8c669ba91e4058c3dcfbefa3116ab66da",
+      "973877dec903570ccc8aea456b8c02c4e7828e6889e8107ca12212fe80f6fe02",
+      "2652908d34425eb60ea7125efc14748b19b7e49b65d7bde0097d13146c530c4d",
+      "c7e3ed321f55083c1bf4cbe763dc91244c3fb66e30317108c4321e233a93ea5f",
+      "7bbd5912eb0caadbe6d5b7ae564b8a7845c9fc6f192f5be989bf3351faf974fb",
+      "b0a6f18b8d52cb7780aa45be91906b51c5b3fbe13ea230d956bb6a936f159c3d",
+      "ea687b1abafb8df69f191f34c03364d4e6172586c1401f2d247b886772108221",
+      "6620b36a23c5865bd8e0170e4c977ad89eb23a055fdb1468113714a675039553",
+      "543f9be661632162d4f05d2e5d76d98abb00198e7d8d687f6b7d3a8495480aea",
+      "40c5663d2344e18997031bd6e873ef69e71d03fceb7ba5e569695aa0873ebcbf",
+      "51b88d753191cac8cdbc07462e1667b3695c004d5b4182b7ae29ba81fb82c804",
+      "49b47f6622ac9884811b9693ac7d35ce2ed4057571b8b8a7173e6a4227e78719",
+      "6ceff0c4c0e707a9a586f4f7e55265a97e3a49e55acc8265f65fa2c9cc7c6676",
+      "3d17a170a0b91085bde7e497f24876ae26a5c47e5fbb00182bbb7da63036be64",
+      "6285cfe4bacc88fb42b426b6fd572d6289cf58754cfd66fd3a4d4ec387a4a452",
+      "da62e1bed673aa459b6b4aa3f4dbdaf5620f3e1ff38be6296e711ebecd762076",
+      "bd63e22969f1af751499e52b9a6ddd7fc3700b0d04c0abe701e2cfb7ac444aef",
+      "069024b3a5300338516307370fe50d0034bcf9a1f3d7316bd640591e1eb3541b",
+      "c242161a1d3a93ca695d0217ac485a4a514144c1feb84ee270d09542d288c5ab",
+      "76a6c1d6c759052b81ed119da90721e159cec52c45ae635bbc7debe6d3ea201e",
+      "eb19604137b7d1ca15a7594409663a8d174b418bb1c59dbdc6d89fa111407cca",
+      "6bf1ee8c69a4e5dea79ff0906ec64a900ed4fed31711f845e1b5feaa514256ac",
+      "586e9e8998556c36e6ca7120e76e631356eb3c89881d02ff98f338bb52eff3a5"
+    ],
+    "mathematics": [
+      "b36ff62ea776df109745447e3d3ac0e023f71a2ac03323f2925f69f327d2861c",
+      "ee60aeebff48bba513a9c00de824ba56e65476f6b008da6c4965beb2478fddf6",
+      "aff4375cbfcda3a0849a1473167257b80ee454accda3eeb79e765bf3902696a8",
+      "3ab84acc3ae5981e848bcea1ceb4699361cc584735bfdd7bdd18d23eb4f6be47",
+      "12e9b946a455d5f149b91555d1eff9dad24c8bd6da70669cc513d0f740a96839",
+      "0607e8236990639a293bde0af7f4af401bb4dea9bb02152412cc3e874bbc6b2c",
+      "e6f4b9d4b30cdd86df507ae6c21104c1e69b0e237b1c1dc0b9ca9e4ab9989277",
+      "e4078a23a9908faf4db95c5b5db0022371271d1b48970465d3f3cfbfba9069e1",
+      "ddbd67afd0c4dba5821b8dfc227f92e21a246501f08040b17765c1c306c65cc9",
+      "94f46d392b893bcd8f5e3312ffed7573acb2324df0f4e75ac79dcdccef0f3692",
+      "e0aff95ff3da97965dbb443cba09de5c98c629e98d161450465484f7bcc097d7",
+      "25d36d1df4fb1fb6dd953d68914dd5fbd2dd367e50f8fb8cacdbacf4451c9e8b",
+      "b74d43e695d9c564baa487fbde9eaa772cdbb9ac7e85574d9eda44ec3acdca8b",
+      "c687f7c1c6b58f02a6a3b5722e53d231bf97639386a177230f647fb9e242226d",
+      "5713c390f6365ff056d0f9a0ad7d79069b63deec72c4aaf0ff7f6421171fdbd9",
+      "d5de2e4bfe4473c5e9535d3775f8544e1f0cf0350141df35d3b669f02f8ed218",
+      "463889442c781d93c54a94da2022f511157a8c7d4655dc7f5e67b142224d2474",
+      "01c59e368cfd07c7279b86dc44bd8d77bf313dad59f9f0e45cf662c3c8fa6a1c",
+      "4a05e0ea905e1abdca67f98f03903e2a2a6d75b875a9866236bb859f29ddade3",
+      "e7a751db4e96aaa7b7d1ac4de0fff2b53ab924d7c83c67ba0b891831a03773ec",
+      "149a8269ef2e478fc3cd01f7d3ce6c673914956efc14273080ef37dfdc6f57a9",
+      "3db0000509ba29dee6522dc0005d778e98c355b71a802d33f3a87819e731852f",
+      "0c5695220c89e4f23954167655dabf26c24f9ca66aaab1d32b6845b19ca5ca34",
+      "58f4949f513319e6fc16516e7ead4f1822db0ac9774ec8942109f4065efa2196",
+      "1f3d8a74a6aaa06be283c0f560b26b2dcff6badc3cc12c717cc5008ba8dd5db6",
+      "6cc492914f36b8e31287a045821a271f356bc161709a46da2aa0e132fbd0fcb5",
+      "a24eaf109cde0a0e080ef850f246cef6162c2b6a01fdc168d982e9aa8eedef6e",
+      "9a512d03ad3f84ae90ebb58d27e22bde6c0596da0e8bd0faacebc930e69a83a3",
+      "cdafbd319c10cf8a6ac7135e17a7d290e47415dcb237f9180bdd8898707a4a89",
+      "bb7d9b582a04dfebd6ef16d14c490e39b3b809df6eb7dc23bf7ac84569159f36",
+      "710477065c9af2183b8e45462f1854277844b7642a16b9fdc114535e13244ac8",
+      "6ca1494db247536cd6eeb8874ace15fe32c82aa9d6d3bf6af054e25e98ddde7b"
+    ],
+    "stories": [
+      "bfa4076572263b4cc394f2f89f76e9cfd243ef4473e069068f43301150a3d952",
+      "24d112ec7a809ebaf12164ce426c1ee3efe29122cbbd70c9541d5716c1fe647f",
+      "7c9980cb0f4cb484e96d2a63d3dc6b7ba8b4079f1026f40cf85b7d5828ee7bdf",
+      "ab98b29fabf675d25dfaca2a8428d33387edd7d1f7e6825138a811e40c45edc4",
+      "ce86b1dff4a9ebbce40d7a363b8c10eee64746290c62a6f920e3b108a4aa9aea",
+      "792ff1388038e0126129c9250946b7962c7b38e133fc9dc1a843e7a8c88e380b",
+      "4f882373d98db526498a4ae94e7af7f1127b0fce6739f68bf2482e097e1a0bcd",
+      "62f5e69ab4a5b0819b8f4955e12ef0e68aee8f7c2d70157f280c60d39be90d95",
+      "938f47334b8e4fc5f8d33aa13b018e42fb10ff9c2fcf846c2ebc808d0eea427e",
+      "88d2185a7a1bbea0aad8345d0bd82ef232cb0d6798c5b2983cf641c5191b6761",
+      "5977a26e2dc70dc7af96fa939f77bb9cab39e150d6679bb1e67beda04ef4fa7e",
+      "df6e70229849a90a6fb3dc9cc5b297a64e3048e9d413df77bfdec31584a0d95f",
+      "cbef9cfe827ceaedff5c6c6ce49d0667c54bb0c95b8136654a5910e81fd150ce",
+      "3fa1b50f8926c4373126b6169b2c3254ede98d48eddb825b9c63388ca880a974",
+      "5e56cd152b1af61b120537a0af3e400bbfbf8fe64a9fb15491496b7ff6e0bde4",
+      "228f60450f12d18a4d7b50a31e45b5a1272b37a9601f17947bbfe40f157f9241",
+      "59c2b35f22a3b74ac2d32d32e2779b32e84ceea6999b8b70eac7d513ee902dd6",
+      "f168df4e35adbfb4f0b0f2a76fad7ed2a1f6cd3fc37de4d55fcabd12256e268b",
+      "c4a7d2600e751f76be5b39ac8d5bccee87c47c59cdab7dc4d2b14e59602c140c",
+      "2d9e8b8fb814a9c5f7090f7046ae04f7a856bc193f56d0560c14a17830cf5120",
+      "da4878dbb649c95ed3db40ac2485554fcf01d9da79607410269bba5875f79bb4",
+      "8097833cee62a50dc4cb8d3dbeefe7958edd668acfd90e4a0d52594c54576331",
+      "9ec29cfc3cfd81e60d577fba4329b0d66fe81f6413bd572756a9eb7f5476961d",
+      "1dfe67b954bb2fa7d5ee0e2365ced6fa935a5f0e69c3d3de65e9c246f3dd6506",
+      "6c0b65dde893335a03c884295c4fe6346bc4e5c998feaa93b4c4e6cfc7e0b640",
+      "379b3688fcff190aa402be537e5b1ed197d88db35de06f8bf1281c2e2cae3c9f",
+      "13d36f9616a5f2abd7f28b3fa068b637e23872be947925158ba52bf8bc9c8a07",
+      "5c6afea3c8cb507954dcf05ed2a85612f70c40525f8fc837bd666137d81e7320",
+      "048fb609fb14f0ec4c587c74cdf495e10daa8889acb5775e39fee17883c9f37c",
+      "6f6fd249e3a6fb60096fcc425046a818c774bb72920306d2b55b9794b9c704c4",
+      "923d81f354838bbff5efa955f1db008ee70424515a1ed0ce814396cf9db7574e",
+      "c28bfc1cc3e94a85f0caeee5e7b788f8e3897dc9fa432e6e6e6569f62d3f70f8"
+    ],
+    "education": [
+      "afca7e2509cdc3b8a166d713432144aec642d0a8a235638b8ea0292f04e7aed1",
+      "02aa6611ac25612b2838081b5ae9df98e75e8663570f53a91f551f332d2538c3",
+      "6348c97fbf1d04146bc8160a6151162b21034f7a071b1f4dccba753ed062786a",
+      "cd0f8e3da5dea9a52b618e00d2a033f751807c0d71ece0d5a9322ef692d1bba4",
+      "3507ab586fd458fa94d5dcb51f4ad5b51eff67729e0dc11837861ff575241c8f",
+      "2443d95e3dc81ef833095b056713409000869d3e9e15a8b4d5239fccedd332d0",
+      "f2a4f43178e7c8d639ff2efc0c0ad09680ccefbed9be65ee4efed963c2cb1004",
+      "b4bf3db3e29670ad07570419fba95838d7bc1a1d620d7645b6b6cc992ecc2ed3",
+      "95c4427b7d7aeedc0901bf8f5bc6d591530ec7fbb1908a28f177d1c11f1d8f38",
+      "8f4af8c7824a3088c0156524b1abe9445ee7a7fcae515b68cd2a39883ac331b3",
+      "bd6c0e69ff53a3a603b2a11db112a5a99c0edc571d75fb009ad6c1e8ec5eac74",
+      "e21fc0708c827b7d570e90a123270d67152fabbf3f956da5147f647f3b494453",
+      "fd5fa71b1daae7c3d2c1bbb754ab97e0cce7688f6db211435e1fd3cda43790a8",
+      "94763986a9707720226075ddf0ed7f1227dbe774c20d2444418c77ae89c593e6",
+      "3e43058a0684007c565797be1d4215000423311ab21e118f0135f9ed54cc4943",
+      "cbb23b0f6f8e788984e6ee4db4e1afb980617b2b2dabeb3252b8f27bb8bcb80b",
+      "4eed6d34847414d75381e03002191454eaded89b529a0a7931a61aaae79d1eab",
+      "748f14495562a6550032f8b4ea41b66c04a182dfe3a388652420fcadfdfd7a1f",
+      "834197ea3203e1cdd7127e7049f10ce197088fbb13faa7fabbe707cebbc53961",
+      "c3ce5af3ee5a7a0288c1705e663aa1009fe3f259d7128468e0f159cfe4d5b744",
+      "b366ed2d37eebfd75e60fafcfd2847e5e2a01ca403dc91dc184bbd378bbd0e1b",
+      "d0e97ae3c8980d9f1f94525105edbe1990816ec352c7ee1fa901bdd6706503a6",
+      "57d4826b78ee04401ed6913249ec20c0060742a6eddc1de65cdd3b2190ed8e7a",
+      "ca3dfb93eb95ffa519dc0e50292152944b954683b22dd7c670fa369abada0270",
+      "f09a17834a1daa8fd4542d2efe699dfb59adaf2a295b5cdd1f1e3028cfb43b2c",
+      "b67407a1d7055524a54fe6fd48d8ddeb841b64e50424638a9869aa5e4fcf2361",
+      "c9a46e5b5be30d66a6c2ec706a6a89a2295d3bf18631ee511b43bdb26a891331",
+      "5aff82f7d456e202fd35076429068d06dca0fcaac77b8372545b3490b816fa9a",
+      "1b381d6905c52fa73911a9f470410fd38a3f3e94e07fb25f356143e1086cb5d3",
+      "426ef77c0bd2bf1be675b6f5139c1eb885b04a92b3024e9bf9f99fdc84eb4374",
+      "1b5cb9c08403845a92ccc58e157a3d8e123cfe1d271d3d0c30e49823d59def64",
+      "4acc01e7cf78e802b91445e3b35347b56a49fb6b663944b5da56e21ec20af70a"
+    ]
+  },
+  "models": {
+    "42/uniform_capacity": {
+      "checkpoint": "/artifacts/studies/expert-capacity-200-20261229-154429/uniform_capacity/step_00001000.pt",
+      "checkpoint_sha256": "1a1a24f3c95bf4c20c24b0c64f3a192c67e435aa4faa191248ccd69ca9358c0f",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 10240,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared"
+      },
+      "groups": {
+        "widths": [
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640
+        ],
+        "group_ids": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "group_role": "paired_id_subset_control",
+        "small_control_groups": [
+          [
+            11,
+            6,
+            7,
+            4
+          ],
+          [
+            5,
+            3,
+            2,
+            10
+          ],
+          [
+            8,
+            0,
+            9,
+            1
+          ]
+        ]
+      }
+    },
+    "42/normal": {
+      "checkpoint": "/artifacts/studies/expert-capacity-200-20261229-154429/normal/step_00001000.pt",
+      "checkpoint_sha256": "c167469b21f6d576be6daaec8895884ae89a0e68586204e1d783090eeee85b09",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 8192,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared"
+      },
+      "groups": {
+        "widths": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "group_ids": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "group_role": "paired_id_subset_control",
+        "small_control_groups": [
+          [
+            11,
+            6,
+            7,
+            4
+          ],
+          [
+            5,
+            3,
+            2,
+            10
+          ],
+          [
+            8,
+            0,
+            9,
+            1
+          ]
+        ]
+      }
+    },
+    "42/mixed": {
+      "checkpoint": "/artifacts/studies/expert-capacity-200-20261229-154429/mixed/step_00001000.pt",
+      "checkpoint_sha256": "6390973394d5dfce86fc8341e4868cfb5ac18a7e676166b06167fd074e7ba84f",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 8192,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared",
+        "expert_hidden_dims": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          1024,
+          1024,
+          1024
+        ]
+      },
+      "groups": {
+        "widths": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          1024,
+          1024,
+          1024
+        ],
+        "group_ids": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "group_role": "large",
+        "small_control_groups": [
+          [
+            11,
+            6,
+            7,
+            4
+          ],
+          [
+            5,
+            3,
+            2,
+            10
+          ],
+          [
+            8,
+            0,
+            9,
+            1
+          ]
+        ]
+      }
+    },
+    "42/shared_large": {
+      "checkpoint": "/artifacts/studies/expert-capacity-200-20261229-154429/shared_large/step_00001000.pt",
+      "checkpoint_sha256": "e2074a2700fbcd0778ac4a82b4e81babc29b16eb83a91bfe166b7eb88e82e6ed",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 8192,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared",
+        "expert_hidden_dims": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          1024,
+          1024,
+          1024
+        ],
+        "shared_expert_ids": [
+          12
+        ]
+      },
+      "groups": {
+        "widths": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          1024,
+          1024,
+          1024
+        ],
+        "group_ids": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "group_role": "large",
+        "small_control_groups": [
+          [
+            11,
+            6,
+            7,
+            4
+          ],
+          [
+            5,
+            3,
+            2,
+            10
+          ],
+          [
+            8,
+            0,
+            9,
+            1
+          ]
+        ]
+      }
+    },
+    "43/normal": {
+      "checkpoint": "/artifacts/studies/capacity-replication-20261230-002952/seed_43/normal/step_00001000.pt",
+      "checkpoint_sha256": "c65fda7054a469db16b421eb2e122fdab87a89b084923370c124ac402bacfdbd",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 8192,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared"
+      },
+      "groups": {
+        "widths": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "group_ids": [
+          1,
+          4,
+          11,
+          12
+        ],
+        "group_role": "paired_id_subset_control",
+        "small_control_groups": [
+          [
+            13,
+            6,
+            15,
+            7
+          ],
+          [
+            2,
+            9,
+            14,
+            0
+          ],
+          [
+            10,
+            3,
+            8,
+            5
+          ]
+        ]
+      }
+    },
+    "43/uniform_capacity": {
+      "checkpoint": "/artifacts/studies/capacity-replication-20261230-002952/seed_43/uniform_capacity/step_00001000.pt",
+      "checkpoint_sha256": "6978cce4ceb53451e6b1e7dde91e69663b0f437252988ccd97c297278e4e7625",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 10240,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared"
+      },
+      "groups": {
+        "widths": [
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640
+        ],
+        "group_ids": [
+          1,
+          4,
+          11,
+          12
+        ],
+        "group_role": "paired_id_subset_control",
+        "small_control_groups": [
+          [
+            13,
+            6,
+            15,
+            7
+          ],
+          [
+            2,
+            9,
+            14,
+            0
+          ],
+          [
+            10,
+            3,
+            8,
+            5
+          ]
+        ]
+      }
+    },
+    "43/mixed": {
+      "checkpoint": "/artifacts/studies/capacity-replication-20261230-002952/seed_43/mixed/step_00001000.pt",
+      "checkpoint_sha256": "912e8eda9479465c89f559bf3e2f8e5f3278b55d4c965969c394f6713b499d9d",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 8192,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared",
+        "expert_hidden_dims": [
+          512,
+          1024,
+          512,
+          512,
+          1024,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          1024,
+          512,
+          512,
+          512
+        ]
+      },
+      "groups": {
+        "widths": [
+          512,
+          1024,
+          512,
+          512,
+          1024,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          1024,
+          512,
+          512,
+          512
+        ],
+        "group_ids": [
+          1,
+          4,
+          11,
+          12
+        ],
+        "group_role": "large",
+        "small_control_groups": [
+          [
+            13,
+            6,
+            15,
+            7
+          ],
+          [
+            2,
+            9,
+            14,
+            0
+          ],
+          [
+            10,
+            3,
+            8,
+            5
+          ]
+        ]
+      }
+    },
+    "43/shared_large": {
+      "checkpoint": "/artifacts/studies/capacity-replication-20261230-002952/seed_43/shared_large/step_00001000.pt",
+      "checkpoint_sha256": "a1260787a4dbc8df4c85fee305011be0f3a6c80ff4eefa14f6395b96c80828bd",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 8192,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared",
+        "expert_hidden_dims": [
+          512,
+          1024,
+          512,
+          512,
+          1024,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          1024,
+          512,
+          512,
+          512
+        ],
+        "shared_expert_ids": [
+          4
+        ]
+      },
+      "groups": {
+        "widths": [
+          512,
+          1024,
+          512,
+          512,
+          1024,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          1024,
+          512,
+          512,
+          512
+        ],
+        "group_ids": [
+          1,
+          4,
+          11,
+          12
+        ],
+        "group_role": "large",
+        "small_control_groups": [
+          [
+            13,
+            6,
+            15,
+            7
+          ],
+          [
+            2,
+            9,
+            14,
+            0
+          ],
+          [
+            10,
+            3,
+            8,
+            5
+          ]
+        ]
+      }
+    },
+    "44/normal": {
+      "checkpoint": "/artifacts/studies/capacity-replication-20261230-002952/seed_44/normal/step_00001000.pt",
+      "checkpoint_sha256": "d7b3d70d76ea18bfad70dfbffe1eb5ccc9eea0065893ccfd32e293187b52423e",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 8192,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared"
+      },
+      "groups": {
+        "widths": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "group_ids": [
+          8,
+          11,
+          13,
+          14
+        ],
+        "group_role": "paired_id_subset_control",
+        "small_control_groups": [
+          [
+            6,
+            9,
+            10,
+            1
+          ],
+          [
+            12,
+            15,
+            2,
+            0
+          ],
+          [
+            7,
+            4,
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "44/uniform_capacity": {
+      "checkpoint": "/artifacts/studies/capacity-replication-20261230-002952/seed_44/uniform_capacity/step_00001000.pt",
+      "checkpoint_sha256": "2916715bdb88995cf925d33752295042b3618af054d147465556ac4ab9f04e31",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 10240,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared"
+      },
+      "groups": {
+        "widths": [
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640
+        ],
+        "group_ids": [
+          8,
+          11,
+          13,
+          14
+        ],
+        "group_role": "paired_id_subset_control",
+        "small_control_groups": [
+          [
+            6,
+            9,
+            10,
+            1
+          ],
+          [
+            12,
+            15,
+            2,
+            0
+          ],
+          [
+            7,
+            4,
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "44/mixed": {
+      "checkpoint": "/artifacts/studies/capacity-replication-20261230-002952/seed_44/mixed/step_00001000.pt",
+      "checkpoint_sha256": "66962da4bb665a1a032992aeec8256bb89ef9121390f233e860a2f842c7132e3",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 8192,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared",
+        "expert_hidden_dims": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          512,
+          512,
+          1024,
+          512,
+          1024,
+          1024,
+          512
+        ]
+      },
+      "groups": {
+        "widths": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          512,
+          512,
+          1024,
+          512,
+          1024,
+          1024,
+          512
+        ],
+        "group_ids": [
+          8,
+          11,
+          13,
+          14
+        ],
+        "group_role": "large",
+        "small_control_groups": [
+          [
+            6,
+            9,
+            10,
+            1
+          ],
+          [
+            12,
+            15,
+            2,
+            0
+          ],
+          [
+            7,
+            4,
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "44/shared_large": {
+      "checkpoint": "/artifacts/studies/capacity-replication-20261230-002952/seed_44/shared_large/step_00001000.pt",
+      "checkpoint_sha256": "3f8bf36768e5ee438758b208241790acf8b68de93221ca5660a186fc08168c48",
+      "settings": {
+        "vocab_size": 16384,
+        "context_len": 512,
+        "num_layers": 8,
+        "d": 512,
+        "num_heads": 8,
+        "num_experts": 16,
+        "active_experts": 4,
+        "initializer_std": 0.02,
+        "mlp_dim": 8192,
+        "dropout": 0.0,
+        "num_loops": 1,
+        "execution_schedule": [
+          "AM"
+        ],
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared",
+        "expert_hidden_dims": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          512,
+          512,
+          1024,
+          512,
+          1024,
+          1024,
+          512
+        ],
+        "shared_expert_ids": [
+          8
+        ]
+      },
+      "groups": {
+        "widths": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          1024,
+          512,
+          512,
+          1024,
+          512,
+          1024,
+          1024,
+          512
+        ],
+        "group_ids": [
+          8,
+          11,
+          13,
+          14
+        ],
+        "group_role": "large",
+        "small_control_groups": [
+          [
+            6,
+            9,
+            10,
+            1
+          ],
+          [
+            12,
+            15,
+            2,
+            0
+          ],
+          [
+            7,
+            4,
+            5,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "completed_interventions": [
+    {
+      "case_id": "42_layer0_large_zero",
+      "model": "42/mixed",
+      "layer": 0,
+      "condition": "large_zero",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer0_small_zero_0",
+      "model": "42/mixed",
+      "layer": 0,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        11,
+        6,
+        7,
+        4
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer0_small_zero_1",
+      "model": "42/mixed",
+      "layer": 0,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        5,
+        3,
+        2,
+        10
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer0_small_zero_2",
+      "model": "42/mixed",
+      "layer": 0,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        8,
+        0,
+        9,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer0_large_half",
+      "model": "42/mixed",
+      "layer": 0,
+      "condition": "large_half",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "42_layer1_large_zero",
+      "model": "42/mixed",
+      "layer": 1,
+      "condition": "large_zero",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer1_small_zero_0",
+      "model": "42/mixed",
+      "layer": 1,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        11,
+        6,
+        7,
+        4
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer1_small_zero_1",
+      "model": "42/mixed",
+      "layer": 1,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        5,
+        3,
+        2,
+        10
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer1_small_zero_2",
+      "model": "42/mixed",
+      "layer": 1,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        8,
+        0,
+        9,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer1_large_half",
+      "model": "42/mixed",
+      "layer": 1,
+      "condition": "large_half",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "42_layer2_large_zero",
+      "model": "42/mixed",
+      "layer": 2,
+      "condition": "large_zero",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer2_small_zero_0",
+      "model": "42/mixed",
+      "layer": 2,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        11,
+        6,
+        7,
+        4
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer2_small_zero_1",
+      "model": "42/mixed",
+      "layer": 2,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        5,
+        3,
+        2,
+        10
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer2_small_zero_2",
+      "model": "42/mixed",
+      "layer": 2,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        8,
+        0,
+        9,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer2_large_half",
+      "model": "42/mixed",
+      "layer": 2,
+      "condition": "large_half",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "42_layer3_large_zero",
+      "model": "42/mixed",
+      "layer": 3,
+      "condition": "large_zero",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer3_small_zero_0",
+      "model": "42/mixed",
+      "layer": 3,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        11,
+        6,
+        7,
+        4
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer3_small_zero_1",
+      "model": "42/mixed",
+      "layer": 3,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        5,
+        3,
+        2,
+        10
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer3_small_zero_2",
+      "model": "42/mixed",
+      "layer": 3,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        8,
+        0,
+        9,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer3_large_half",
+      "model": "42/mixed",
+      "layer": 3,
+      "condition": "large_half",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "42_layer4_large_zero",
+      "model": "42/mixed",
+      "layer": 4,
+      "condition": "large_zero",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer4_small_zero_0",
+      "model": "42/mixed",
+      "layer": 4,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        11,
+        6,
+        7,
+        4
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer4_small_zero_1",
+      "model": "42/mixed",
+      "layer": 4,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        5,
+        3,
+        2,
+        10
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer4_small_zero_2",
+      "model": "42/mixed",
+      "layer": 4,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        8,
+        0,
+        9,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer4_large_half",
+      "model": "42/mixed",
+      "layer": 4,
+      "condition": "large_half",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "42_layer5_large_zero",
+      "model": "42/mixed",
+      "layer": 5,
+      "condition": "large_zero",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer5_small_zero_0",
+      "model": "42/mixed",
+      "layer": 5,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        11,
+        6,
+        7,
+        4
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer5_small_zero_1",
+      "model": "42/mixed",
+      "layer": 5,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        5,
+        3,
+        2,
+        10
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer5_small_zero_2",
+      "model": "42/mixed",
+      "layer": 5,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        8,
+        0,
+        9,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer5_large_half",
+      "model": "42/mixed",
+      "layer": 5,
+      "condition": "large_half",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "42_layer6_large_zero",
+      "model": "42/mixed",
+      "layer": 6,
+      "condition": "large_zero",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer6_small_zero_0",
+      "model": "42/mixed",
+      "layer": 6,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        11,
+        6,
+        7,
+        4
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer6_small_zero_1",
+      "model": "42/mixed",
+      "layer": 6,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        5,
+        3,
+        2,
+        10
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer6_small_zero_2",
+      "model": "42/mixed",
+      "layer": 6,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        8,
+        0,
+        9,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer6_large_half",
+      "model": "42/mixed",
+      "layer": 6,
+      "condition": "large_half",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "42_layer7_large_zero",
+      "model": "42/mixed",
+      "layer": 7,
+      "condition": "large_zero",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer7_small_zero_0",
+      "model": "42/mixed",
+      "layer": 7,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        11,
+        6,
+        7,
+        4
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer7_small_zero_1",
+      "model": "42/mixed",
+      "layer": 7,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        5,
+        3,
+        2,
+        10
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer7_small_zero_2",
+      "model": "42/mixed",
+      "layer": 7,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        8,
+        0,
+        9,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "42_layer7_large_half",
+      "model": "42/mixed",
+      "layer": 7,
+      "condition": "large_half",
+      "expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "43_layer0_large_zero",
+      "model": "43/mixed",
+      "layer": 0,
+      "condition": "large_zero",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer0_small_zero_0",
+      "model": "43/mixed",
+      "layer": 0,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        13,
+        6,
+        15,
+        7
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer0_small_zero_1",
+      "model": "43/mixed",
+      "layer": 0,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        2,
+        9,
+        14,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer0_small_zero_2",
+      "model": "43/mixed",
+      "layer": 0,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        10,
+        3,
+        8,
+        5
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer0_large_half",
+      "model": "43/mixed",
+      "layer": 0,
+      "condition": "large_half",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "43_layer1_large_zero",
+      "model": "43/mixed",
+      "layer": 1,
+      "condition": "large_zero",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer1_small_zero_0",
+      "model": "43/mixed",
+      "layer": 1,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        13,
+        6,
+        15,
+        7
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer1_small_zero_1",
+      "model": "43/mixed",
+      "layer": 1,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        2,
+        9,
+        14,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer1_small_zero_2",
+      "model": "43/mixed",
+      "layer": 1,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        10,
+        3,
+        8,
+        5
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer1_large_half",
+      "model": "43/mixed",
+      "layer": 1,
+      "condition": "large_half",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "43_layer2_large_zero",
+      "model": "43/mixed",
+      "layer": 2,
+      "condition": "large_zero",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer2_small_zero_0",
+      "model": "43/mixed",
+      "layer": 2,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        13,
+        6,
+        15,
+        7
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer2_small_zero_1",
+      "model": "43/mixed",
+      "layer": 2,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        2,
+        9,
+        14,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer2_small_zero_2",
+      "model": "43/mixed",
+      "layer": 2,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        10,
+        3,
+        8,
+        5
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer2_large_half",
+      "model": "43/mixed",
+      "layer": 2,
+      "condition": "large_half",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "43_layer3_large_zero",
+      "model": "43/mixed",
+      "layer": 3,
+      "condition": "large_zero",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer3_small_zero_0",
+      "model": "43/mixed",
+      "layer": 3,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        13,
+        6,
+        15,
+        7
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer3_small_zero_1",
+      "model": "43/mixed",
+      "layer": 3,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        2,
+        9,
+        14,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer3_small_zero_2",
+      "model": "43/mixed",
+      "layer": 3,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        10,
+        3,
+        8,
+        5
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer3_large_half",
+      "model": "43/mixed",
+      "layer": 3,
+      "condition": "large_half",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "43_layer4_large_zero",
+      "model": "43/mixed",
+      "layer": 4,
+      "condition": "large_zero",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer4_small_zero_0",
+      "model": "43/mixed",
+      "layer": 4,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        13,
+        6,
+        15,
+        7
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer4_small_zero_1",
+      "model": "43/mixed",
+      "layer": 4,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        2,
+        9,
+        14,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer4_small_zero_2",
+      "model": "43/mixed",
+      "layer": 4,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        10,
+        3,
+        8,
+        5
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer4_large_half",
+      "model": "43/mixed",
+      "layer": 4,
+      "condition": "large_half",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "43_layer5_large_zero",
+      "model": "43/mixed",
+      "layer": 5,
+      "condition": "large_zero",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer5_small_zero_0",
+      "model": "43/mixed",
+      "layer": 5,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        13,
+        6,
+        15,
+        7
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer5_small_zero_1",
+      "model": "43/mixed",
+      "layer": 5,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        2,
+        9,
+        14,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer5_small_zero_2",
+      "model": "43/mixed",
+      "layer": 5,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        10,
+        3,
+        8,
+        5
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer5_large_half",
+      "model": "43/mixed",
+      "layer": 5,
+      "condition": "large_half",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "43_layer6_large_zero",
+      "model": "43/mixed",
+      "layer": 6,
+      "condition": "large_zero",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer6_small_zero_0",
+      "model": "43/mixed",
+      "layer": 6,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        13,
+        6,
+        15,
+        7
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer6_small_zero_1",
+      "model": "43/mixed",
+      "layer": 6,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        2,
+        9,
+        14,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer6_small_zero_2",
+      "model": "43/mixed",
+      "layer": 6,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        10,
+        3,
+        8,
+        5
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer6_large_half",
+      "model": "43/mixed",
+      "layer": 6,
+      "condition": "large_half",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "43_layer7_large_zero",
+      "model": "43/mixed",
+      "layer": 7,
+      "condition": "large_zero",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer7_small_zero_0",
+      "model": "43/mixed",
+      "layer": 7,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        13,
+        6,
+        15,
+        7
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer7_small_zero_1",
+      "model": "43/mixed",
+      "layer": 7,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        2,
+        9,
+        14,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer7_small_zero_2",
+      "model": "43/mixed",
+      "layer": 7,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        10,
+        3,
+        8,
+        5
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "43_layer7_large_half",
+      "model": "43/mixed",
+      "layer": 7,
+      "condition": "large_half",
+      "expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "44_layer0_large_zero",
+      "model": "44/mixed",
+      "layer": 0,
+      "condition": "large_zero",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer0_small_zero_0",
+      "model": "44/mixed",
+      "layer": 0,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        6,
+        9,
+        10,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer0_small_zero_1",
+      "model": "44/mixed",
+      "layer": 0,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        12,
+        15,
+        2,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer0_small_zero_2",
+      "model": "44/mixed",
+      "layer": 0,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer0_large_half",
+      "model": "44/mixed",
+      "layer": 0,
+      "condition": "large_half",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "44_layer1_large_zero",
+      "model": "44/mixed",
+      "layer": 1,
+      "condition": "large_zero",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer1_small_zero_0",
+      "model": "44/mixed",
+      "layer": 1,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        6,
+        9,
+        10,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer1_small_zero_1",
+      "model": "44/mixed",
+      "layer": 1,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        12,
+        15,
+        2,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer1_small_zero_2",
+      "model": "44/mixed",
+      "layer": 1,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer1_large_half",
+      "model": "44/mixed",
+      "layer": 1,
+      "condition": "large_half",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "44_layer2_large_zero",
+      "model": "44/mixed",
+      "layer": 2,
+      "condition": "large_zero",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer2_small_zero_0",
+      "model": "44/mixed",
+      "layer": 2,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        6,
+        9,
+        10,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer2_small_zero_1",
+      "model": "44/mixed",
+      "layer": 2,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        12,
+        15,
+        2,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer2_small_zero_2",
+      "model": "44/mixed",
+      "layer": 2,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer2_large_half",
+      "model": "44/mixed",
+      "layer": 2,
+      "condition": "large_half",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "44_layer3_large_zero",
+      "model": "44/mixed",
+      "layer": 3,
+      "condition": "large_zero",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer3_small_zero_0",
+      "model": "44/mixed",
+      "layer": 3,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        6,
+        9,
+        10,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer3_small_zero_1",
+      "model": "44/mixed",
+      "layer": 3,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        12,
+        15,
+        2,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer3_small_zero_2",
+      "model": "44/mixed",
+      "layer": 3,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer3_large_half",
+      "model": "44/mixed",
+      "layer": 3,
+      "condition": "large_half",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "44_layer4_large_zero",
+      "model": "44/mixed",
+      "layer": 4,
+      "condition": "large_zero",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer4_small_zero_0",
+      "model": "44/mixed",
+      "layer": 4,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        6,
+        9,
+        10,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer4_small_zero_1",
+      "model": "44/mixed",
+      "layer": 4,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        12,
+        15,
+        2,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer4_small_zero_2",
+      "model": "44/mixed",
+      "layer": 4,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer4_large_half",
+      "model": "44/mixed",
+      "layer": 4,
+      "condition": "large_half",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "44_layer5_large_zero",
+      "model": "44/mixed",
+      "layer": 5,
+      "condition": "large_zero",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer5_small_zero_0",
+      "model": "44/mixed",
+      "layer": 5,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        6,
+        9,
+        10,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer5_small_zero_1",
+      "model": "44/mixed",
+      "layer": 5,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        12,
+        15,
+        2,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer5_small_zero_2",
+      "model": "44/mixed",
+      "layer": 5,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer5_large_half",
+      "model": "44/mixed",
+      "layer": 5,
+      "condition": "large_half",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "44_layer6_large_zero",
+      "model": "44/mixed",
+      "layer": 6,
+      "condition": "large_zero",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer6_small_zero_0",
+      "model": "44/mixed",
+      "layer": 6,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        6,
+        9,
+        10,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer6_small_zero_1",
+      "model": "44/mixed",
+      "layer": 6,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        12,
+        15,
+        2,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer6_small_zero_2",
+      "model": "44/mixed",
+      "layer": 6,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer6_large_half",
+      "model": "44/mixed",
+      "layer": 6,
+      "condition": "large_half",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.5
+    },
+    {
+      "case_id": "44_layer7_large_zero",
+      "model": "44/mixed",
+      "layer": 7,
+      "condition": "large_zero",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer7_small_zero_0",
+      "model": "44/mixed",
+      "layer": 7,
+      "condition": "small_zero_0",
+      "expert_ids": [
+        6,
+        9,
+        10,
+        1
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer7_small_zero_1",
+      "model": "44/mixed",
+      "layer": 7,
+      "condition": "small_zero_1",
+      "expert_ids": [
+        12,
+        15,
+        2,
+        0
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer7_small_zero_2",
+      "model": "44/mixed",
+      "layer": 7,
+      "condition": "small_zero_2",
+      "expert_ids": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "scale": 0.0
+    },
+    {
+      "case_id": "44_layer7_large_half",
+      "model": "44/mixed",
+      "layer": 7,
+      "condition": "large_half",
+      "expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "scale": 0.5
+    }
+  ],
+  "torch_version": "2.15.0+cu132",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "cuda_version": "13.2"
+}
