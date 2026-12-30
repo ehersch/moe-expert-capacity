@@ -1,0 +1,39 @@
+{
+  "name": "paired-10m-attention-ratio",
+  "seed": 42,
+  "token_budget_per_variant": 10000000,
+  "recurrence_unit": "entire eight-block core",
+  "variants": [
+    {
+      "name": "am_am",
+      "execution_schedule": [
+        "AM",
+        "AM"
+      ]
+    },
+    {
+      "name": "am_m",
+      "execution_schedule": [
+        "AM",
+        "M"
+      ]
+    },
+    {
+      "name": "aam_aam",
+      "execution_schedule": [
+        "A",
+        "AM",
+        "A",
+        "AM"
+      ]
+    }
+  ],
+  "gpu_hard_timeout_seconds": 1800,
+  "training_soft_limit_seconds": 1450,
+  "smoke_updates": 3,
+  "checkpoint_interval": 50,
+  "evaluation_interval": 100,
+  "probe_documents_per_domain": 8,
+  "comparison_documents_per_domain": 32,
+  "automatic_continuation": false
+}

@@ -1,0 +1,5 @@
+# Matplotlib SVG paths legitimately contain trailing separator whitespace.
+*.svg whitespace=-blank-at-eol
+
+# Keep generated CSVs portable without CRLF-only diffs.
+*.csv text eol=lf

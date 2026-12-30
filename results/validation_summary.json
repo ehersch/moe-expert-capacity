@@ -1,0 +1,361 @@
+{
+  "complete": true,
+  "target_step": 1000,
+  "metric": "cross_entropy_nats_per_token",
+  "per_seed": [
+    {
+      "seed": 42,
+      "variant": "normal",
+      "validation_loss": 4.600715613365173,
+      "by_domain": {
+        "knowledge": 5.207146883010864,
+        "programming": 4.6910200119018555,
+        "mathematics": 4.842077851295471,
+        "stories": 2.845900535583496,
+        "education": 5.41743278503418
+      },
+      "parameters": {
+        "total": 84386432,
+        "active_per_token": 33956480,
+        "experts": 67239936
+      },
+      "paired_large_expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "seed": 42,
+      "variant": "uniform_capacity",
+      "validation_loss": 4.566592073440551,
+      "by_domain": {
+        "knowledge": 5.164237976074219,
+        "programming": 4.665083169937134,
+        "mathematics": 4.805007576942444,
+        "stories": 2.8186123371124268,
+        "education": 5.380019307136536
+      },
+      "parameters": {
+        "total": 101180032,
+        "active_per_token": 38154880,
+        "experts": 84033536
+      },
+      "paired_large_expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "seed": 42,
+      "variant": "mixed",
+      "validation_loss": 4.565019726753235,
+      "by_domain": {
+        "knowledge": 5.160899519920349,
+        "programming": 4.657713055610657,
+        "mathematics": 4.815448999404907,
+        "stories": 2.8082677125930786,
+        "education": 5.382769346237183
+      },
+      "parameters": {
+        "total": 101180032,
+        "active_per_token": 38154880,
+        "experts": 84033536,
+        "active_per_token_min": 33956480,
+        "active_per_token_max": 50750080
+      },
+      "paired_large_expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "seed": 42,
+      "variant": "shared_large",
+      "validation_loss": 4.530880868434906,
+      "by_domain": {
+        "knowledge": 5.089520215988159,
+        "programming": 4.636062741279602,
+        "mathematics": 4.784397602081299,
+        "stories": 2.826158583164215,
+        "education": 5.318265199661255
+      },
+      "parameters": {
+        "total": 101180032,
+        "active_per_token": 40673920,
+        "experts": 84033536,
+        "active_per_token_min": 38154880,
+        "active_per_token_max": 50750080
+      },
+      "paired_large_expert_ids": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "seed": 43,
+      "variant": "normal",
+      "validation_loss": 4.61064646244049,
+      "by_domain": {
+        "knowledge": 5.213749289512634,
+        "programming": 4.728107810020447,
+        "mathematics": 4.83103334903717,
+        "stories": 2.867741107940674,
+        "education": 5.412600755691528
+      },
+      "parameters": {
+        "total": 84386432,
+        "active_per_token": 33956480,
+        "experts": 67239936
+      },
+      "paired_large_expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ]
+    },
+    {
+      "seed": 43,
+      "variant": "uniform_capacity",
+      "validation_loss": 4.58734747171402,
+      "by_domain": {
+        "knowledge": 5.192916631698608,
+        "programming": 4.687349796295166,
+        "mathematics": 4.83250892162323,
+        "stories": 2.8443331122398376,
+        "education": 5.379628896713257
+      },
+      "parameters": {
+        "total": 101180032,
+        "active_per_token": 38154880,
+        "experts": 84033536
+      },
+      "paired_large_expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ]
+    },
+    {
+      "seed": 43,
+      "variant": "mixed",
+      "validation_loss": 4.55624178647995,
+      "by_domain": {
+        "knowledge": 5.147947311401367,
+        "programming": 4.682022452354431,
+        "mathematics": 4.7823415994644165,
+        "stories": 2.8163111805915833,
+        "education": 5.352586388587952
+      },
+      "parameters": {
+        "total": 101180032,
+        "active_per_token": 38154880,
+        "experts": 84033536,
+        "active_per_token_min": 33956480,
+        "active_per_token_max": 50750080
+      },
+      "paired_large_expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ]
+    },
+    {
+      "seed": 43,
+      "variant": "shared_large",
+      "validation_loss": 4.526749181747436,
+      "by_domain": {
+        "knowledge": 5.092644929885864,
+        "programming": 4.649536728858948,
+        "mathematics": 4.761470079421997,
+        "stories": 2.8224637508392334,
+        "education": 5.30763041973114
+      },
+      "parameters": {
+        "total": 101180032,
+        "active_per_token": 40673920,
+        "experts": 84033536,
+        "active_per_token_min": 38154880,
+        "active_per_token_max": 50750080
+      },
+      "paired_large_expert_ids": [
+        1,
+        4,
+        11,
+        12
+      ]
+    },
+    {
+      "seed": 44,
+      "variant": "normal",
+      "validation_loss": 4.645318269729614,
+      "by_domain": {
+        "knowledge": 5.277552247047424,
+        "programming": 4.762405157089233,
+        "mathematics": 4.857710480690002,
+        "stories": 2.8956103324890137,
+        "education": 5.4333131313323975
+      },
+      "parameters": {
+        "total": 84386432,
+        "active_per_token": 33956480,
+        "experts": 67239936
+      },
+      "paired_large_expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ]
+    },
+    {
+      "seed": 44,
+      "variant": "uniform_capacity",
+      "validation_loss": 4.5963697075843815,
+      "by_domain": {
+        "knowledge": 5.200883388519287,
+        "programming": 4.707936644554138,
+        "mathematics": 4.839501738548279,
+        "stories": 2.8430705666542053,
+        "education": 5.390456199645996
+      },
+      "parameters": {
+        "total": 101180032,
+        "active_per_token": 38154880,
+        "experts": 84033536
+      },
+      "paired_large_expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ]
+    },
+    {
+      "seed": 44,
+      "variant": "mixed",
+      "validation_loss": 4.580544018745423,
+      "by_domain": {
+        "knowledge": 5.176233530044556,
+        "programming": 4.708281755447388,
+        "mathematics": 4.797191262245178,
+        "stories": 2.8412554264068604,
+        "education": 5.37975811958313
+      },
+      "parameters": {
+        "total": 101180032,
+        "active_per_token": 38154880,
+        "experts": 84033536,
+        "active_per_token_min": 33956480,
+        "active_per_token_max": 50750080
+      },
+      "paired_large_expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ]
+    },
+    {
+      "seed": 44,
+      "variant": "shared_large",
+      "validation_loss": 4.522540581226349,
+      "by_domain": {
+        "knowledge": 5.079702615737915,
+        "programming": 4.642603039741516,
+        "mathematics": 4.774515867233276,
+        "stories": 2.811054289340973,
+        "education": 5.304827094078064
+      },
+      "parameters": {
+        "total": 101180032,
+        "active_per_token": 40673920,
+        "experts": 84033536,
+        "active_per_token_min": 38154880,
+        "active_per_token_max": 50750080
+      },
+      "paired_large_expert_ids": [
+        8,
+        11,
+        13,
+        14
+      ]
+    }
+  ],
+  "aggregates": {
+    "normal": {
+      "seeds": 3,
+      "values": [
+        4.600715613365173,
+        4.61064646244049,
+        4.645318269729614
+      ],
+      "mean_validation_loss": 4.618893448511759,
+      "sample_sd_validation_loss": 0.023417062649612675,
+      "paired_difference_vs_uniform": [
+        0.03412353992462158,
+        0.023298990726470237,
+        0.0489485621452328
+      ],
+      "mean_paired_difference_vs_uniform": 0.035457030932108204
+    },
+    "uniform_capacity": {
+      "seeds": 3,
+      "values": [
+        4.566592073440551,
+        4.58734747171402,
+        4.5963697075843815
+      ],
+      "mean_validation_loss": 4.583436417579651,
+      "sample_sd_validation_loss": 0.015269221726480457,
+      "paired_difference_vs_uniform": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_paired_difference_vs_uniform": 0.0
+    },
+    "mixed": {
+      "seeds": 3,
+      "values": [
+        4.565019726753235,
+        4.55624178647995,
+        4.580544018745423
+      ],
+      "mean_validation_loss": 4.567268510659535,
+      "sample_sd_validation_loss": 0.012306193362050633,
+      "paired_difference_vs_uniform": [
+        -0.0015723466873165393,
+        -0.031105685234070535,
+        -0.01582568883895874
+      ],
+      "mean_paired_difference_vs_uniform": -0.01616790692011527
+    },
+    "shared_large": {
+      "seeds": 3,
+      "values": [
+        4.530880868434906,
+        4.526749181747436,
+        4.522540581226349
+      ],
+      "mean_validation_loss": 4.526723543802897,
+      "sample_sd_validation_loss": 0.0041702027119139935,
+      "paired_difference_vs_uniform": [
+        -0.0357112050056454,
+        -0.060598289966583785,
+        -0.0738291263580324
+      ],
+      "mean_paired_difference_vs_uniform": -0.05671287377675386
+    }
+  }
+}

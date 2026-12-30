@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+.netrc
+.modal.toml
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.tmp
+*.log
+data/
+checkpoints/
+wandb/
+
+# Raw per-token evaluation arrays stay local and on the evaluation Volume.
+/results/ablations/**/*.npz
+
+/results/screening/**/*.npz
+
+/results/residual/**/*.npz
+
+# Local migration bundle; its extracted source is tracked under legacy/.
+/archives/
+
+# Regenerable capacity-report bundles and the expanded duplicate of raw JSONL.
+/results/capacity/**/report_bundle.zip
+/results/capacity/**/plots/expert_timeseries.csv

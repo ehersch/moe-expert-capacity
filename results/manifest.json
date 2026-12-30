@@ -1,0 +1,56 @@
+{
+  "source_group": "results",
+  "source_commit": "e974807cf989ec45c8b8e6d2300c4f2351b9ead4",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "step": 1000,
+  "table": [
+    {
+      "variant": "normal",
+      "parameters": 84386432,
+      "mean_loss": 4.618893448511759,
+      "sample_sd_loss": 0.023417062649612675,
+      "latency_4x128_ms": 59.69357950000642,
+      "latency_8x512_ms": 61.33704900000225
+    },
+    {
+      "variant": "uniform_capacity",
+      "parameters": 101180032,
+      "mean_loss": 4.583436417579651,
+      "sample_sd_loss": 0.015269221726480457,
+      "latency_4x128_ms": 59.84984799998472,
+      "latency_8x512_ms": 61.6076155000016
+    },
+    {
+      "variant": "mixed",
+      "parameters": 101180032,
+      "mean_loss": 4.567268510659535,
+      "sample_sd_loss": 0.012306193362050633,
+      "latency_4x128_ms": 59.75889849999305,
+      "latency_8x512_ms": 61.49364649999711
+    },
+    {
+      "variant": "shared_large",
+      "parameters": 101180032,
+      "mean_loss": 4.526723543802897,
+      "sample_sd_loss": 0.0041702027119139935,
+      "latency_4x128_ms": 61.93040049998899,
+      "latency_8x512_ms": 64.0595474999941
+    }
+  ],
+  "figures": [
+    "dataset-validation-differences.svg",
+    "large-expert-routing-over-time.svg",
+    "quality-versus-latency.svg",
+    "routing-heatmaps.svg",
+    "routing-versus-contribution.svg",
+    "validation-by-seed.svg",
+    "validation-over-time.svg"
+  ],
+  "latency_aggregation": "Median of 15 seed/domain case medians per architecture and workload; same GPU session, 12 timed rounds per case",
+  "note": "No new training or inference launched. Figures use saved measurements. Output energy excludes cross-expert vector terms and is not causal importance.",
+  "metric": "cross_entropy_nats_per_token"
+}

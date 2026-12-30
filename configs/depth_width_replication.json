@@ -1,0 +1,77 @@
+{
+  "name": "depth-width-replication",
+  "seed": 42,
+  "token_budget_per_variant": 10000000,
+  "recurrence_unit": "within each physical block; eight blocks traversed once",
+  "variants": [
+    {
+      "name": "single_narrow",
+      "execution_schedule": [
+        "AM"
+      ],
+      "model_overrides": {
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared"
+      }
+    },
+    {
+      "name": "shared_deep",
+      "execution_schedule": [
+        "AM",
+        "M"
+      ],
+      "model_overrides": {
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared"
+      }
+    },
+    {
+      "name": "independent_deep",
+      "execution_schedule": [
+        "AM",
+        "M"
+      ],
+      "model_overrides": {
+        "recurrence_unit": "block",
+        "ffn_sharing": "independent"
+      }
+    },
+    {
+      "name": "wide",
+      "execution_schedule": [
+        "AM"
+      ],
+      "model_overrides": {
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared",
+        "mlp_dim": 16384
+      }
+    }
+  ],
+  "gpu_hard_timeout_seconds": 1800,
+  "training_soft_limit_seconds": 1450,
+  "smoke_updates": 3,
+  "checkpoint_interval": 1000,
+  "evaluation_interval": 300,
+  "probe_documents_per_domain": 2,
+  "comparison_documents_per_domain": 32,
+  "automatic_continuation": false,
+  "initialization_mode": "shared_backbone",
+  "native_forward": true,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "training_epochs": 1,
+  "long_training_epochs": 3,
+  "budget_policy": {
+    "conservative_resource_usd_per_second": 0.00095,
+    "overhead_reserve_usd": 1.0,
+    "startup_margin_seconds": 120,
+    "short_hard_timeout_seconds": 1800,
+    "long_hard_timeout_seconds": 5400,
+    "long_training_soft_limit_seconds": 4800,
+    "automatic_continuation": false
+  }
+}

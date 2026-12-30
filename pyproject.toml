@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moe-expert-capacity"
+version = "0.1.0"
+description = "Mixed-size experts, routing dynamics, and shared experts at matched parameter counts"
+requires-python = ">=3.12"
+dependencies = ["torch>=2.15.0", "numpy>=2.0", "einops>=0.8.2", "tokenizers>=0.22,<0.23", "datasets>=3.0", "huggingface-hub>=0.25"]
+
+[project.optional-dependencies]
+study = ["matplotlib>=3.9"]
+cloud = ["modal>=1.0", "wandb>=0.19"]
+moe = []
+
+[tool.setuptools.packages.find]
+include = ["looped_moe*"]

@@ -1,0 +1,51 @@
+{
+  "name": "paired-10m-ffn-depth-width",
+  "seed": 42,
+  "token_budget_per_variant": 10000000,
+  "recurrence_unit": "within each physical block; eight blocks traversed once",
+  "variants": [
+    {
+      "name": "shared_deep",
+      "execution_schedule": [
+        "AM",
+        "M"
+      ],
+      "model_overrides": {
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared"
+      }
+    },
+    {
+      "name": "independent_deep",
+      "execution_schedule": [
+        "AM",
+        "M"
+      ],
+      "model_overrides": {
+        "recurrence_unit": "block",
+        "ffn_sharing": "independent"
+      }
+    },
+    {
+      "name": "wide",
+      "execution_schedule": [
+        "AM"
+      ],
+      "model_overrides": {
+        "recurrence_unit": "block",
+        "ffn_sharing": "shared",
+        "mlp_dim": 16384
+      }
+    }
+  ],
+  "gpu_hard_timeout_seconds": 1800,
+  "training_soft_limit_seconds": 1450,
+  "smoke_updates": 3,
+  "checkpoint_interval": 1000,
+  "evaluation_interval": 100,
+  "probe_documents_per_domain": 8,
+  "comparison_documents_per_domain": 32,
+  "automatic_continuation": false,
+  "initialization_mode": "shared_backbone",
+  "native_forward": true
+}

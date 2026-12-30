@@ -1,0 +1,20 @@
+{
+  "name": "expert-capacity-pilot",
+  "seed": 42,
+  "initial_steps": 200,
+  "cache_token_budget": 10000000,
+  "training_epochs": 5,
+  "planned_token_presentations": 50000000,
+  "initial_budget_usd": 5,
+  "target_study_budget_usd": 50,
+  "maximum_study_budget_usd": 80,
+  "gpu_hard_timeout_seconds": 900,
+  "training_soft_limit_seconds": 660,
+  "variants": [
+    {"name": "normal", "model_overrides": {"mlp_dim": 8192}},
+    {"name": "wide", "model_overrides": {"mlp_dim": 16384}},
+    {"name": "mixed", "model_overrides": {"expert_hidden_dims": [512,512,512,512,512,512,512,512,512,512,512,512,1024,1024,1024,1024]}},
+    {"name": "shared_large", "model_overrides": {"expert_hidden_dims": [512,512,512,512,512,512,512,512,512,512,512,512,1024,1024,1024,1024], "shared_expert_ids": [12]}},
+    {"name": "uniform_capacity", "model_overrides": {"mlp_dim": 10240}}
+  ]
+}
