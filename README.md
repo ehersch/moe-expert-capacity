@@ -103,3 +103,12 @@ See [PROVENANCE.md](PROVENANCE.md) for the source extraction and
 [validation metric conventions](docs/validation-metrics.md). Original model
 weights, optimizer states, corpora, account secrets and unrelated project
 history are not included.
+
+## Token difficulty and contribution follow-up
+
+The bounded inference-only follow-up pairs fixed-reference token loss with expert
+choices and output magnitudes, then tests one-layer large/small group removal and
+half-scaling in saved mixed checkpoints. See [the protocol](docs/token-difficulty-diagnostics.md).
+It includes checkpoint identity checks, document-paired uncertainty and automatic
+CPU report generation. It does not start during installation or testing; the
+original Modal entrypoint requires the author's existing checkpoint Volume.
