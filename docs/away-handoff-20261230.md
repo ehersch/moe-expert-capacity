@@ -75,8 +75,8 @@ MODAL_PROFILE=herschethan uv run --extra cloud python scripts/fetch_token_diagno
 
 Results were pushed to LoopedMoE at `1500ccf` and the separate code repository
 at `a41de38`. The separate repository remains private; this instruction to run
-diagnostics does not change its visibility. The published blog has not yet been
-edited with these new follow-up findings.
+diagnostics does not change its visibility. The follow-up findings have since been added to the blog at
+https://ehersch.github.io/moe-expert-capacity/#large-output-ablation.
 
 ## What the results do and do not settle
 

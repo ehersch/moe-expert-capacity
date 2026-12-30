@@ -74,3 +74,5 @@ data, CSVs and figures were downloaded; no raw document text or model weights.
 
 This follow-up addresses diagnostic gaps in the current runs. It does not test
 whether longer training or larger models produce emergent always-on experts.
+
+[Blog discussion](https://ehersch.github.io/moe-expert-capacity/#large-output-ablation). Rebuild its compact figure with `uv run python scripts/plot_blog_ablation.py`.
