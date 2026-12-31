@@ -11,10 +11,6 @@ raw probe measurements and document hashes. The run stopped at its time limit,
 so no ablation measurements were collected. Missing values must not be treated
 as measured zero.
 
-[Research design](../../docs/research-plan.md) describes the proposed asymmetric
-schedules and required diagnostic changes. [Next experiments](../../docs/next-experiments.md)
-prioritizes analysis and interventions before additional training.
-
 Per-update training routing is captured by default, independently of probe intervals.
 See [routing history](../../docs/routing-history.md) for the raw schema, per-dataset
 selection heatmaps and expert line charts, CSV export and resume behavior.

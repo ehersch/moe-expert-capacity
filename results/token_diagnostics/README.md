@@ -3,10 +3,8 @@
 [Five-figure report](plots/index.html) · [Token difficulty CSV](token_difficulty.csv) ·
 [Paired ablations CSV](paired_ablation.csv) · [Summary JSON](summary.json)
 
-Completed 12 saved checkpoints and 120 paired output interventions in **543.0
-seconds of GPU-call execution**. Report generation ran separately on CPU. The
-additional scheduling allowance was $3; conservative accounting including a $1
-overhead reserve is **$1.5159**, not an invoice. No new training was started.
+I evaluated 12 saved checkpoints and 120 one-layer output interventions in
+543 seconds of GPU execution.
 
 ## What the run tests
 
@@ -27,8 +25,7 @@ overhead reserve is **$1.5159**, not an invoice. No new training was started.
 large-expert selected-slot share increases from easiest to hardest quintile in
 seeds 42 and 44 but decreases in seed 43. Mean increases across seeds are 2.26
 percentage points for knowledge, 0.81 for programming, 1.11 for mathematics,
-approximately zero for TinyStories, and 1.95 for education. These do not establish
-a universal difficult-token role. The uniform paired-ID control is included in
+approximately zero for TinyStories, and 1.95 for education. The direction reverses across seeds. The uniform paired-ID control is included in
 the plots to expose preferences associated with the ID subset itself.
 
 **The large contributions are useful to the existing checkpoints.** Mean loss
@@ -72,7 +69,5 @@ are separate from the larger full-validation-cache routing analysis in the blog.
 Raw compressed arrays remain on the private Modal Volume. Only reports, summary
 data, CSVs and figures were downloaded; no raw document text or model weights.
 
-This follow-up addresses diagnostic gaps in the current runs. It does not test
-whether longer training or larger models produce emergent always-on experts.
 
 [Blog discussion](https://ehersch.github.io/moe-expert-capacity/#large-output-ablation). Rebuild its compact figure with `uv run python scripts/plot_blog_ablation.py`.
